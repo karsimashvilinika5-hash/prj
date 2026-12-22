@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>კონტაქტი — RiffHouse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a href="index.html" class="logo">RiffHouse</a>
+        <nav aria-label="მთავარი ნავიგაცია">
+            <ul class="nav-list">
+                <li><a href="index.html">მთავარი</a></li>
+                <li><a href="about.html">ჩვენ შესახებ</a></li>
+                <li><a href="services.html">სერვისები</a></li>
+                <li><a href="contact.html" class="active">კონტაქტი</a></li>
+                <li><a href="login.html">შესვლა</a></li>
+                <li><a href="resgister.html">რეგისტრაცია</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+                <section class="contact-channels" aria-labelledby="channels-table-title">
+            <h2 id="channels-table-title" class="section-title">საკონტაქტო არხების ცხრილი</h2>
+            <p class="channels-intro">მოკლე აღწერა, თუ რისთვის გამოიყენება თითოეული საკონტაქტო არხი:</p>
+
+            <div class="table-wrap">
+                <table class="channels-table">
+                    <thead>
+                        <tr>
+                            <th>არხი</th>
+                            <th>კონტაქტი / ბმული</th>
+                            <th>როდის გამოიყენება და აღწერა</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>ელ-ფოსტა</strong></td>
+                            <td><a href="mailto:hello@riffhouse.example">hello@riffhouse.example</a></td>
+                            <td>დეტალური კითხვებისთვის, შეკვეთების ინფორმაციისთვისა და ოფიციალური მიმოწერისთვის.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ტელეფონი</strong></td>
+                            <td><a href="tel:+995555000111">+995 555 000 111</a></td>
+                            <td>სწრაფი კონსულტაციისთვის, გიტარის შერჩევასა და სახელოსნოში ჩაწერაზე (ორშ–შაბ, 11:00–19:00).</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Instagram</strong></td>
+                            <td><a href="https://instagram.com/riffhouse.example" target="_blank" rel="noopener noreferrer">@riffhouse.example</a></td>
+                            <td>ახალი მოდელების ფოტო/ვიდეო მიმოხილვების სანახავად და Direct-ში სწრაფი კითხვის გასაგზავნად.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Messenger</strong></td>
+                            <td><a href="https://m.me/riffhouse.example" target="_blank" rel="noopener noreferrer">RiffHouse Messenger</a></td>
+                            <td>მოკლე მიმოწერისთვის, ინსტრუმენტის სურათების გაზიარებისა და სერვისის დეტალების დასაზუსტებლად.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>მისამართი</strong></td>
+                            <td>რუსთაველის გამზირი #24 </td>
+                            <td>ადგილზე მისასვლელად, გიტარების მოსასინჯად და სახელოსნო სერვისის ჩასაბარებლად.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="form-box">
+            <h1>დაგვიკავშირდით</h1>
+            <p>მოგვწერეთ გიტარის შერჩევის, შეკვეთის ან სახელოსნო სერვისის შესახებ.</p>
+
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">სახელი</label>
+                    <input id="name" name="name" type="text" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">ელ-ფოსტა</label>
+                    <input id="email" name="email" type="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="topic">თემა</label>
+                    <select id="topic" name="topic">
+                        <option value="guitar">გიტარის შერჩევა</option>
+                        <option value="service">სერვისი / შეკეთება</option>
+                        <option value="order">შეკვეთა</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">შეტყობინება</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+
+                <button type="submit" class="btn">გაგზავნა</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>RiffHouse — გიტარების მაღაზია და სახელოსნო</p>
+    </footer>
+</body>
+</html>
